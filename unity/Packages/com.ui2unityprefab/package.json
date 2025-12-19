@@ -1,0 +1,12 @@
+{
+  "name": "com.ui2unityprefab",
+  "version": "0.1.0",
+  "displayName": "UI2UnityPrefab (Offline, Free)",
+  "description": "Import ui_spec.json + slices to generate Unity UGUI prefab.",
+  "unity": "2021.3",
+  "author": {
+    "name": "UI2UnityPrefab"
+  }
+}
+
+

@@ -1,0 +1,11 @@
+{
+  "name": "UI2UnityPrefab.Editor",
+  "references": [
+    "UI2UnityPrefab.Runtime"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ]
+}
+
+
